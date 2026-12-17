@@ -145,7 +145,7 @@ Currency is INR. It is set in `site.ts`, and every price is formatted with `form
 The references show desktop only. Build mobile with equal care and check 375, 768, 1024 and 1440px.
 
 - Header: menu icon, logo and bag only, same component as desktop. Everything else is in the menu drawer.
-- Hero (below 1024px): same as desktop: full-bleed photo with the header transparent over it and Phones: full screen; headline, line and button centred in the exact middle of the hero over the photo (text may sit over the jewellery), with no overlay or scrim on phones (the photo keeps its original colours); a soft text shadow on the headline and line keeps them readable. Tablets: about 112vw tall. Category links and product card are hidden below 1280px.
+- Hero (below 1024px): same as desktop: full-bleed photo with the header transparent over it and Phones: full screen; headline and line centred in the space above the ring, the Shop now button centred in the space below it, so nothing covers the jewellery; with no overlay or scrim on phones (the photo keeps its original colours); a soft text shadow on the headline and line keeps them readable. Tablets: about 112vw tall. Category links and product card are hidden below 1280px.
 - Category row: scrolls sideways inside its own row if it does not fit.
 - Products: two columns; the carousel shows about 1.5 cards and swipes.
 - Editorial pair and category tiles: stacked or scrollable.

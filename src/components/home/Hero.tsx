@@ -47,8 +47,8 @@ export function Hero() {
 
       {/* Phones: text centred in the middle of the hero, over the photo. Tablets: left, near the top. Desktop: left, vertically centred. */}
       <ScrollLayer lift={60} fade className="relative h-full">
-      <div className="relative flex h-full items-center justify-center px-5 pt-[72px] sm:px-8 md:items-start md:justify-start md:pt-[150px] lg:items-center lg:px-12 lg:pb-10 lg:pt-20">
-        <div className="flex max-w-[620px] flex-col items-center gap-5 text-center [text-shadow:0_1px_14px_rgb(0_0_0/0.45)] md:[text-shadow:none] sm:gap-6 md:items-start md:text-left lg:gap-7">
+      <div className="relative flex h-full items-stretch justify-center px-5 pb-[9svh] pt-[max(104px,15svh)] sm:px-8 md:items-start md:justify-start md:pt-[150px] lg:items-center lg:px-12 lg:pb-10 lg:pt-20">
+        <div className="flex h-full max-w-[620px] flex-col items-center gap-5 text-center md:h-auto [text-shadow:0_1px_14px_rgb(0_0_0/0.45)] md:[text-shadow:none] sm:gap-6 md:items-start md:text-left lg:gap-7">
           <Reveal delay={0.2}>
             <h1
               id="hero-title"
@@ -64,7 +64,7 @@ export function Hero() {
               Simple rings, earrings, bracelets and necklaces.
             </p>
           </Reveal>
-          <Reveal delay={0.5} className="flex flex-wrap items-center justify-center gap-3 pt-2 [text-shadow:none] md:justify-start">
+          <Reveal delay={0.5} className="mt-auto flex flex-wrap items-center justify-center gap-3 pt-2 [text-shadow:none] md:mt-0 md:justify-start">
             <Link
               href="/shop"
               className="label-caps inline-flex min-h-12 items-center rounded-full bg-white px-7 font-medium text-ink transition-colors duration-500 hover:bg-ivory"
