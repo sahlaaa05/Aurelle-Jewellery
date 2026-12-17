@@ -1,0 +1,44 @@
+feature,area,priority,original,clone,notes
+Announcement bar with link,layout,could,yes,skip,removed at the user's request
+One consistent header on every page (transparent over hero then solid),layout,must,yes,yes,ref E; replaces the ref A two-row header and the ref C hero header
+Mobile header with menu drawer,layout,must,no,yes,not in refs; required by CLAUDE.md
+Full-bleed full-height photo hero,home,must,yes,yes,ref E; photo public/assets/hero.gif
+Hero product spotlight card,home,must,yes,yes,ref E; reads a real product from the catalogue
+Hero bracketed category links,home,could,yes,skip,removed at the user's request
+Collections showcase with overlapping editorial photos,home,must,yes,yes,ref D; photos public/assets/img4.jpg and img2.jpg
+Black-and-white to colour scroll section with quote,home,should,no,yes,user idea; full screen; colour blooms from the ring; photo public/assets/quote-ring.jpg (Burst)
+Two-row desktop header (search / logo / icons then nav),layout,could,yes,skip,replaced by ref E single-row header
+Hero collection card (photo + white card + Explore),home,could,yes,skip,ref C; replaced by ref E product card
+Main header hidden on home until hero scrolls away,layout,could,yes,skip,replaced by transparent-then-solid header
+Split hero with headline and button,home,could,yes,skip,replaced by ref C then ref E
+Category row with icons and item counts,home,could,yes,skip,removed to reduce clutter; hero links and category tiles cover it
+Featured products grid with view all,home,must,yes,yes,ref A + B
+Product card badges (new / sold out),catalogue,must,yes,yes,only real data-driven badges
+Wishlist heart on product cards,wishlist,must,yes,yes,ref B
+Editorial pair of tall tiles,home,could,yes,skip,replaced by the collections showcase
+Brand statement block,home,could,yes,skip,replaced by the quote section
+New arrivals carousel with arrows,home,should,yes,yes,ref B
+Browse by category tiles,home,could,yes,skip,replaced by cut-out category row under the hero
+Footer with links and contact,layout,must,no,yes,not shown in refs
+Shop page with filters and sorting,catalogue,must,no,yes,from CLAUDE.md
+Category pages,catalogue,must,no,yes,from CLAUDE.md
+Product page with sizes and add to cart,catalogue,must,no,yes,from CLAUDE.md
+Collections page,catalogue,should,yes,yes,homepage section links to /collections
+Cart persisted to localStorage,cart,must,no,yes,Zustand
+Wishlist page,wishlist,must,no,yes,Zustand
+Checkout interface (no payments),checkout,could,no,yes,ask which payment provider before connecting
+Search,catalogue,could,yes,yes,header link goes to /shop until search exists
+Account area,account,could,yes,yes,no auth decided yet; ref E shows a Log in button
+Best seller / selling fast badges,catalogue,could,yes,skip,needs real sales data; not invented
+Sale countdown with percentage off,marketing,could,yes,skip,no real discount supplied; CLAUDE.md forbids inventing discounts
+Free shipping threshold message,marketing,could,yes,skip,business promise not supplied
+Colour swatches on cards,catalogue,could,yes,skip,product shape has no colour variants
+Currency and language switchers,layout,could,yes,skip,INR and English only in v1
+Reference brands' logos photos and copy,brand,could,yes,skip,owned by the original brands
+Consistent section intros and scroll fade-ins across the homepage,home,should,no,yes,numbers and small labels removed at the user's request
+Category row with transparent cut-out pieces under the hero,home,must,no,yes,user request; cut-outs made from sample photos
+Quick add to bag on product cards,catalogue,should,no,yes,rings link to the product page to choose a size
+Styled not-found page,layout,should,no,yes,
+Slide-in bag drawer (opens from header and after add),cart,must,no,yes,full /cart page kept for View bag
+Bridal and Watches categories,catalogue,should,no,yes,user request; 18 more sample products (30 total)
+Our story and contact pages,content,should,no,yes,placeholder copy; contact form uses the visitor's email app once an address is set

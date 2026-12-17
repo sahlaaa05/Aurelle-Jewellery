@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+/* Design tokens: see CLAUDE.md. Use these in components, never raw hex. */
+@theme {
+  --color-*: initial;
+  --color-ivory: #fbf8f3;
+  --color-cream: #f1ece5;
+  --color-blush: #efe5e0;
+  --color-champagne: #f5edd3;
+  --color-sage: #dde3d3;
+  --color-clay: #7a5e4d;
+  --color-ink: #1e1b18;
+  --color-stone: #6b645b;
+  --color-line: #e6dfd6;
+  --color-bronze: #8c5a2b;
+  --color-espresso: #2a1d16;
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-transparent: transparent;
+  --color-current: currentColor;
+
+  --font-sans: var(--font-jost), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-cormorant), ui-serif, Georgia, serif;
+
+  --radius-tile: 6px;
+  --radius-button: 4px;
+  --radius-panel: 20px;
+  --radius-card: 12px;
+
+  --ease-quiet: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --animate-reveal: reveal 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+  @keyframes reveal {
+    from {
+      opacity: 0;
+      transform: translateY(14px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+}
+
+@utility container-site {
+  width: 100%;
+  max-width: 1440px;
+  margin-inline: auto;
+  padding-inline: 20px;
+  @media (width >= 64rem) {
+    padding-inline: 48px;
+  }
+}
+
+@utility section-gap {
+  padding-block: 64px;
+  @media (width >= 64rem) {
+    padding-block: 104px;
+  }
+}
+
+@utility label-caps {
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Base styles live in the base layer so component utilities can override them. */
+@layer base {
+  html {
+    background: var(--color-ivory);
+    color: var(--color-ink);
+  }
+
+  body {
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    overflow-x: clip;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-bronze);
+    outline-offset: 3px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
