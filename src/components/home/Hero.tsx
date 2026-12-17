@@ -49,6 +49,8 @@ export function Hero() {
       <ScrollLayer lift={60} fade className="relative h-full">
       <div className="relative flex h-full items-stretch justify-center px-5 pb-[9svh] pt-[max(104px,15svh)] sm:px-8 md:items-start md:justify-start md:pt-[150px] lg:items-center lg:px-12 lg:pb-10 lg:pt-20">
         <div className="flex h-full max-w-[620px] flex-col items-center gap-5 text-center md:h-auto [text-shadow:0_1px_14px_rgb(0_0_0/0.45)] md:[text-shadow:none] sm:gap-6 md:items-start md:text-left lg:gap-7">
+          {/* Phones: headline and line anchored so the line ends just above the ring (ring top sits at about 58% of the hero). */}
+          <div className="absolute inset-x-5 bottom-[47%] flex flex-col items-center gap-5 sm:inset-x-8 sm:gap-6 md:static md:items-start lg:gap-7">
           <Reveal delay={0.2}>
             <h1
               id="hero-title"
@@ -64,6 +66,7 @@ export function Hero() {
               Simple rings, earrings, bracelets and necklaces.
             </p>
           </Reveal>
+          </div>
           <Reveal delay={0.5} className="mt-auto flex flex-wrap items-center justify-center gap-3 pt-2 [text-shadow:none] md:mt-0 md:justify-start">
             <Link
               href="/shop"
