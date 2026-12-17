@@ -67,7 +67,8 @@ export function Hero() {
             </p>
           </Reveal>
           </div>
-          <Reveal delay={0.5} className="mt-auto flex flex-wrap items-center justify-center gap-3 pt-2 [text-shadow:none] md:mt-0 md:justify-start">
+          {/* Phones: button starts just below the ring (about 80% down the hero). */}
+          <Reveal delay={0.5} className="absolute inset-x-5 top-[80%] flex flex-wrap items-center justify-center gap-3 [text-shadow:none] sm:inset-x-8 md:static md:justify-start md:pt-2">
             <Link
               href="/shop"
               className="label-caps inline-flex min-h-12 items-center rounded-full bg-white px-7 font-medium text-ink transition-colors duration-500 hover:bg-ivory"
